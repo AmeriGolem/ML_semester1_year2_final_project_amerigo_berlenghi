@@ -1,0 +1,17 @@
+# Logs
+logs/
+
+# Cached / generated data
+evolution_cache.json
+game_ids.txt
+gen9_doublesou_prebattle.json
+pokedex_data.json
+pokemon_team_dataset.csv
+
+# Python / Jupyter artifacts
+__pycache__/
+.ipynb_checkpoints/
+
+# Optional: OS/editor noise
+.DS_Store
+.vscode/
